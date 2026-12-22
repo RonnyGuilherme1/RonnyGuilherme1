@@ -26,6 +26,7 @@ O código desses sistemas é privado. Os links podem levar até 1 minuto para ab
 ## Formação e experiência
 
 - Técnico de Suporte Help Desk na Conecta Ponto e Acesso, desde 2025
+- Passagem pelo TI da Ferreira Costa
 - Técnico em Desenvolvimento de Sistemas, ETE Ministro Fernando Lyra
 - Análise e Desenvolvimento de Sistemas, FAMEESP, até o 2º período
 
